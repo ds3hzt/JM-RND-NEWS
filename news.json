@@ -1,5 +1,74 @@
 [
   {
+    "date": "2026-12-17",
+    "region": "해외",
+    "category": "친환경·회수",
+    "title": "Engineers recover 95% of the gold from old electronics with liquid metal and sunlight - TechSpot",
+    "summary": "해외 연구진이 액체 금속과 햇빛을 이용해 폐전자제품에서 95%의 금을 회수하는 기술을 개발했다. 이 방법은 기존 회수 방식보다 친환경적이며 효율적이다.",
+    "keywords": [
+      "금 회수",
+      "액체 금속",
+      "폐전자제품",
+      "친환경"
+    ],
+    "background": "전자 폐기물에서 귀금속을 회수하는 기술은 자원 재활용과 환경 보호 측면에서 중요하다. 기존 방법은 화학약품 사용과 에너지 소모가 크다.",
+    "impact": "이 기술은 도금 및 전자부품 재활용 현장에 적용 시 폐기물 처리 비용 절감과 친환경 공정 도입에 기여할 수 있다.",
+    "source": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPY0NzV25aa1pDc1VRSWpIV24xRHNBN1h1WVpyUVNlcjRCa25oOFFIanphUDdfbHdlUk1mdDhMR0lYb2xGNTc4Q2JTak9HVmlwZmpOTjhHbWg0TldVM24yQmFYbV9KTEFNMk9SWWhlbEdlQ2hKVDhyRnktWjVLSjhJUFRIN3A2ZWVYVVV1elVHNjl0Y0l0NHliVHhELUg?oc=5",
+    "published": "2026-12-16"
+  },
+  {
+    "date": "2026-12-17",
+    "region": "해외",
+    "category": "산업동향",
+    "title": "Taesung Wins First SOCAMM Substrate Plating Equipment Order From Simmtech - THE ELEC, Korea Electronics Industry Media",
+    "summary": "태성은 심텍으로부터 SOCAMM 기판 도금 장비 첫 수주를 받았다. 이번 수주는 태성의 도금 장비 기술력과 시장 진입을 보여준다.",
+    "keywords": [
+      "태성",
+      "SOCAMM",
+      "기판 도금 장비",
+      "수주"
+    ],
+    "background": "SOCAMM(Substrate On Chip Advanced Multi-Metal) 기술은 반도체 및 전자부품의 고성능화를 위한 기판 도금 기술이다.",
+    "impact": "태성의 장비가 현장에 도입되면 국내 반도체 및 전자부품 제조 공정의 경쟁력 강화에 기여할 것으로 보인다.",
+    "source": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1hQmVsS3o0UE1ZUUJlMEJrWmt2ZGhxMmhrZDhxY2FSRjM5MHhkdXhSUnVDMVMxekdiVjYxOTFKY2kwVDc5dEpMMHBCWXdCRVktZmNQTGowRGl4aHJVQm9QX1lLcFNsMGs?oc=5",
+    "published": "2026-12-15"
+  },
+  {
+    "date": "2026-12-17",
+    "region": "해외",
+    "category": "산업동향",
+    "title": "Enabling AI and HPC Manufacturing in the APAC Region—Precision Across the Interconnect Stack - EE Times Asia",
+    "summary": "아시아태평양 지역에서 AI 및 HPC(고성능 컴퓨팅) 제조를 지원하기 위한 정밀 인터커넥트 기술 동향을 소개한다. 이 기술은 반도체 및 전자부품의 성능 향상에 필수적이다.",
+    "keywords": [
+      "AI 제조",
+      "HPC",
+      "인터커넥트",
+      "아시아태평양"
+    ],
+    "background": "AI와 HPC 수요 증가에 따라 고성능 반도체 제조 기술과 정밀 도금 기술이 중요해지고 있다.",
+    "impact": "정밀 도금 기술의 발전은 전자부품의 신뢰성과 성능을 높여 국내외 제조 경쟁력 강화에 기여할 수 있다.",
+    "source": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNc1JtWDBodUZlYWQya001VjFDTkl2RWhfcDBZaXU0bXVzUHhRVHpwSHRMcmdzVmEyMGtVcnhvYk5NdHJrZDNRb0tTSmhFb1o2RFV0N0I4Nl9XeG5PeUFZai1JREVLLVp6SE5GTEVRcGQ5cjM5V3NrX1p6NUdiMFhfYzlMai0ySk1SYzFYY0U1aXBOVHQ5aF8tV3BZZ0dlWEJsakRqMVJjUWp0NDRaamk1VTFjU1lTVXZf?oc=5",
+    "published": "2026-12-15"
+  },
+  {
+    "date": "2026-12-17",
+    "region": "해외",
+    "category": "산업동향",
+    "title": "EST Enters AI Semiconductor Glass-Substrate Market With Advanced-Packaging Electrostatic Chuck - 매일경제",
+    "summary": "EST가 첨단 패키징용 정전척 기술로 AI 반도체용 유리 기판 시장에 진출했다. 이는 반도체 제조 공정의 핵심 장비 기술이다.",
+    "keywords": [
+      "EST",
+      "AI 반도체",
+      "유리 기판",
+      "정전척",
+      "첨단 패키징"
+    ],
+    "background": "AI 반도체 제조에는 고정밀 기판과 패키징 기술이 필수이며, 정전척은 이를 위한 핵심 장비다.",
+    "impact": "EST의 기술 도입은 국내 AI 반도체 제조 장비 산업 발전과 해외 시장 확대에 긍정적 영향을 줄 수 있다.",
+    "source": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1WazF6Z0lkbC05LVpNWmVUaUJGWmVWejVHTHRXVmNPSkFxMno4WEw5MjFydkN2OFJlUU5lVFVibzNnd1d4eHljdHlLR1F3d3I3NEdR?oc=5",
+    "published": "2026-12-15"
+  },
+  {
     "date": "2026-12-16",
     "region": "해외",
     "category": "산업동향",
