@@ -1,5 +1,22 @@
 [
   {
+    "date": "2026-12-23",
+    "region": "국내",
+    "category": "도금기술",
+    "title": "[현장] 구리핀을 유리에 직접 심는다…글라시온이 제시한 AI 반도체 유리기판 해법",
+    "summary": "글라시온이 AI 반도체용 유리기판에 구리핀을 직접 심는 기술을 제시했다. 이 기술은 기존 반도체 제조 공정에서 유리기판과 구리핀의 접합 문제를 해결하는 새로운 접근법이다.",
+    "keywords": [
+      "구리핀",
+      "유리기판",
+      "AI 반도체",
+      "글라시온"
+    ],
+    "background": "AI 반도체는 고성능과 미세회로 구현을 위해 새로운 기판 소재와 접합 기술이 요구된다. 구리핀을 유리에 직접 심는 기술은 전기적 연결성과 내구성을 높이는 데 중요하다.",
+    "impact": "이 기술은 AI 반도체 제조 공정에서 기판과 전극 간 접합 신뢰성을 향상시켜 전기적 성능과 제품 수율 개선에 기여할 수 있다.",
+    "source": "https://news.google.com/rss/articles/CBMitgJBVV95cUxNbDgzT09tNjU2TnJkamZBNW4wem83VWJSSDNqbDFiQXlvcG5jM2JKWmtmdGZlTXZrclh0eE44QndCZnZlbENJc1RLWnBjTURNc3Z0dDRpM3RabVZ3b3ZxaWcyTEdVUzJ6aE9uc2pLR09pTUR0ajFLc0taOTB4ZDBVb1hjbEV5Y0hJdjFMSFlIa2pScW9aWVpES2k4M1owS0lvd3pNVVVrSnphckdMUE5KT29PbVg3RHUtQWVyc2IzTzRrNWdoMElzZ0VSYUl1SmcxMjVJOFF3TlFkcEoyY3lzU0Q4TTRkeUVQVHlneGI4NW9qZlJxRFl0UldyWmxBWmdtM05BTlh4Y3BVM0gyX01JRzhLa0RzVnZuQWdCVFB4dnVHc0pCLXpUakV3bjNVY0RYS3F1dWVn?oc=5",
+    "published": "2026-12-22"
+  },
+  {
     "date": "2026-12-22",
     "region": "국내",
     "category": "산업동향",
