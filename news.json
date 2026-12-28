@@ -1,5 +1,23 @@
 [
   {
+    "date": "2026-12-28",
+    "region": "국내",
+    "category": "산업동향",
+    "title": "파네시아, AMD 손잡고 CXL 기반 AI 데이터센터 시장 공략",
+    "summary": "파네시아가 AMD와 협력하여 CXL(Compute Express Link) 기반 AI 데이터센터 시장을 공략한다. 이 협력은 AI 데이터센터의 고성능 컴퓨팅 요구를 충족시키기 위한 기술 개발에 중점을 둔다.",
+    "keywords": [
+      "파네시아",
+      "AMD",
+      "CXL",
+      "AI 데이터센터",
+      "협력"
+    ],
+    "background": "CXL은 고속 컴퓨팅과 메모리 확장을 지원하는 인터커넥트 기술로, AI 데이터센터의 효율성과 성능 향상에 중요한 역할을 한다.",
+    "impact": "이번 협력은 국내 AI 데이터센터 기술 경쟁력 강화와 관련 전기도금 및 전자부품 제조 분야에 긍정적 영향을 미칠 것으로 보인다.",
+    "source": "https://news.google.com/rss/articles/CBMickFVX3lxTE95MVFDYmlhT1ozUmN5S19GVS1VZEYwdEdVMzJNQXpXdTNRRWJiQXVNVWZVSS1iVEg0TnBXTDNXSFNzdUtKMDJKYXFZODkyWFBTN1YzS3NCNUNPbnpKU2F4V0xtcmJHV1R6TlpmR3plaWhEd9IBdkFVX3lxTE54SDlkRUo2YTdmclFIMFo0SklDbk1CVTYtY3VwYWxtS1phejU4bHJhZlNyZ1JDSGMyWGlCaGdQTi1XdEZ0UHM1bm9KOWJjMlBmQzNoOFZXQWpIcGU1b1o4a04yallzZEdHcVJydHpRSEtQNDd4RVE?oc=5",
+    "published": "2026-12-27"
+  },
+  {
     "date": "2026-12-27",
     "region": "해외",
     "category": "도금기술",
